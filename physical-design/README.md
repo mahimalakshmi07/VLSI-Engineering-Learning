@@ -18,3 +18,7 @@ Topics include:
 
 \- Timing Analysis
 
+
+
+Physical design helps ensure that the chip layout meets area, power and performance requirements.
+
