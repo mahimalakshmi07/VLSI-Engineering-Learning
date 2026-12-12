@@ -18,5 +18,5 @@ Topics include:
 
 \- RTL design
 
-Learning basic Verilog HDL concepts.
+Understanding Verilog HDL for implementing digital circuits
 
